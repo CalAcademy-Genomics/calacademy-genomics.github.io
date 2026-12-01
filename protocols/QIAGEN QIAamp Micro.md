@@ -73,8 +73,8 @@ If you are extracting DNA from small samples that are stored in EtOH, it is best
 24. Analyze your DNA purity using the [Nanodrop](https://ccg-cas.github.io/protocols/nanodrop.html).
 
 {: .warning }
-> <img src='https://github.com/CCG-CAS/gh-pages/blob/main/assets/GHS-corrosive.png?raw=true' alt="GHS Corrosive" width='48' align='left'>
-> <img src='https://github.com/CCG-CAS/gh-pages/blob/main/assets/GHS-flammable.png?raw=true' alt='GHS Flammable' width="48" align='left'>
+> <img src="https://github.com/CCG-CAS/gh-pages/blob/main/assets/GHS-corrosive.png?raw=true" alt="GHS Corrosive" width="48" align="left">
+> <img src="https://github.com/CCG-CAS/gh-pages/blob/main/assets/GHS-flammable.png?raw=true" alt="GHS Flammable" width="48" align="left">
 > All guanidine hydrochloride/EtOH waste must be disposed of in its designated waste bottle. This includes all Buffer AL, EtOH, Buffer AW1, and Buffer AW2 waste.
 
 {: .greentip}
