@@ -88,9 +88,9 @@ Be mindful when opening your tubes as the lids can be dirty with solution after 
 21. Analyze your DNA purity using the [Nanodrop](https://ccg-cas.github.io/protocols/nanodrop.html).
 
 {: .warning }
-<img src='https://github.com/CCG-CAS/gh-pages/blob/main/assets/GHS-corrosive.png?raw=true' alt="GHS Corrosive" width='48' align='left'>
-<img src='https://github.com/CCG-CAS/gh-pages/blob/main/assets/GHS-flammable.png?raw=true' alt='GHS Flammable' width="48" align='left'>
-All guanidine hydrochloride/EtOH waste must be disposed of in its designated waste bottle. This includes all Buffer AL, EtOH, Buffer AW1, and Buffer AW2 waste.
+> <img src='https://github.com/CCG-CAS/gh-pages/blob/main/assets/GHS-corrosive.png?raw=true' alt="GHS Corrosive" width='48' align='left'>
+> <img src='https://github.com/CCG-CAS/gh-pages/blob/main/assets/GHS-flammable.png?raw=true' alt='GHS Flammable' width="48" align='left'>
+> All guanidine hydrochloride/EtOH waste must be disposed of in its designated waste bottle. This includes all Buffer AL, EtOH, Buffer AW1, and Buffer AW2 waste.
 
 {: .greentip}
 When extracting many samples at once, you can use the same tip to add the wash buffers. Be very careful when doing this to not let the tip come into contact with any of the tubes. Also, be very careful to eject the buffer slowly against the back wall of the spin column to reduce splashing, and change your tip when changing buffers.
