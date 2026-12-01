@@ -89,13 +89,7 @@ If possible, use material taken from young, freshly formed leaves since they con
 39. Proceed with QC.
 
 {: .warning }
-<img src='https://github.com/CCG-CAS/gh-pages/blob/main/assets/GHS-corrosive.png?raw=true'
-    alt="GHS Corrosive" 
-    width='48'
-    align='left'>
-<img src='https://github.com/CCG-CAS/gh-pages/blob/main/assets/GHS-flammable.png?raw=true'
-    alt='GHS Flammable'
-    width="48"
-    align='left'>
+<img src='https://github.com/CCG-CAS/gh-pages/blob/main/assets/GHS-corrosive.png?raw=true' alt="GHS Corrosive" width='48' align='left'>
+<img src='https://github.com/CCG-CAS/gh-pages/blob/main/assets/GHS-flammable.png?raw=true' alt='GHS Flammable' width="48" align='left'>
 All guanidine hydrochloride/EtOH waste must be disposed of in its designated waste bottle. This includes all Buffer AL, EtOH, Buffer AW1, and Buffer AW2 waste. Buffer AW1 with EtOH added must read: “Guanidine hydrochloride - Warning! Irritant, Reactive - Do not mix with Bleach” & “Ethanol – Danger! Flammable.”
 Buffer AW2 with EtOH added must read: “Ethanol – Danger! Flammable.”
