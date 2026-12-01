@@ -67,7 +67,6 @@ Be mindful when opening your tubes as the lids can be dirty with solution after 
 
 8. **Centrifuge spin columns 1 min at 6,000 g** (8,000 rpm). 
 > When you remove the tubes from the centrifuge, verify that all liquid transferred from the spin column to the collection tube. Discard flowthrough into the Hazardous Waste container. If you see liquid still in the spin column, this means the filter in the column is clogged. Before proceeding, spin those clogged tubes again for 15 seconds at 13,000 x g (12,700 rpm). If the filter remains clogged, use a pipette to aspirate off and discard the supernatant that is in the spin column before proceeding.
-
 9. Transfer spin columns to new 2 mL collection tubes.
 10. **Add 500 µL AW1 Buffer** <code style="color : black">(white cap)</code> to spin columns.
 11. **Centrifuge spin columns 1 min at 6,000 g** (8,000 rpm). Discard flowthrough.
@@ -76,16 +75,12 @@ Be mindful when opening your tubes as the lids can be dirty with solution after 
 14. **Centrifuge spin columns 3 min at 20,000 g** (14,000 rpm). 
 > {: .caution}
 > When removing the spin columns from the centrifuge, be careful not to let the flowthrough come into contact with the spin column. It is important to dry the membrane of the DNeasy Mini spin column, since residual ethanol may interfere with subsequent reactions. If this happens, spin for 15 sec at the same speed to dry the column again. Discard flowthrough.
-
 15. Transfer the spin columns to labeled, 2.0 mL screw-cap tubes. 
 > {: .note}
 > It is very important at this step that you transfer the correct spin column to the correct labeled 2.0 mL storage tube! Be sure tubes are labeled with your extraction ID and extraction date.
-
 16. **Add 50–200 µL AE Buffer** <code style="color : olive">(yellow tube)</code> to each of the spin columns.
 > {: .note} 
 > 30 µL is the minimum elution volume required to saturate the filter.
-
-{:style="counter-reset:none"}
 17. **Incubate 1–3 min at 55 °C** to increase DNA yield.
 18. **Centrifuge 1 min at 6,000 g** (8,000 rpm).
 19. Discard your spin columns. Cap your tubes (with labels).
@@ -93,14 +88,8 @@ Be mindful when opening your tubes as the lids can be dirty with solution after 
 21. Analyze your DNA purity using the [Nanodrop](https://ccg-cas.github.io/protocols/nanodrop.html).
 
 {: .warning }
-<img src='https://github.com/CCG-CAS/gh-pages/blob/main/assets/GHS-corrosive.png?raw=true'
-    alt="GHS Corrosive" 
-    width='48'
-    align='left'>
-<img src='https://github.com/CCG-CAS/gh-pages/blob/main/assets/GHS-flammable.png?raw=true'
-    alt='GHS Flammable'
-    width="48"
-    align='left'>
+<img src='https://github.com/CCG-CAS/gh-pages/blob/main/assets/GHS-corrosive.png?raw=true' alt="GHS Corrosive" width='48' align='left'>
+<img src='https://github.com/CCG-CAS/gh-pages/blob/main/assets/GHS-flammable.png?raw=true' alt='GHS Flammable' width="48" align='left'>
 All guanidine hydrochloride/EtOH waste must be disposed of in its designated waste bottle. This includes all Buffer AL, EtOH, Buffer AW1, and Buffer AW2 waste.
 
 {: .greentip}
