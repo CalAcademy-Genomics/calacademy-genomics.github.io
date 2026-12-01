@@ -18,12 +18,14 @@ For (non-blood) tissue samples, click [here](https://calacademy-genomics.github.
 - (1) QIAGEN DNeasy Mini spin column and collection tube, labeled
 - (2) QIAGEN collection tubes (additional)
 - (1) Sample storage tube (Eppendorf or screw-cap, 1.5–2 mL), labeled
+
 #### Reagent aliquots, labeled (including your initials):
 - Proteinase K <code style="color : blue">(small blue tube)</code>
 - AL buffer <code style="color : green">(green tube)</code>
 - AW1 wash <code style="color : black">(white cap)</code>
 - AW2 wash <code style="color : blue">(blue cap)</code>
 - AE buffer <code style="color : olive">(yellow tube)</code>
+
 #### Additional reagents, labeled (including your initials):
 - 100% ethanol, molecular-grade
 - Phosphate-buffered saline (PBS, 1X)
