@@ -1,8 +1,8 @@
 ---
 layout: default
 title: Plate Reader
-parent: Quantification
-ancestor: Protocols
+parent: Lab Equipment
+ancestor: Lab Equipment
 ---
 
 # Checking DNA concentration with the Gemini EM Plate Reader and Qubit™ dsDNA HS Chemistry
