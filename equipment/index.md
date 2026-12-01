@@ -27,4 +27,4 @@ The CCG has a variety of equipment available to research staff and their student
 * Two Eppendorf 5810R centrifuges (and deep-well plate rotor)
 * Oxford Nanopore PromethION 2 Solo and MinION (and Razer Blade 16 Gaming Laptop for field sequencing)
 * BentoLab all-in-one PCR system
-* Two -80 degree freezers outfitted with emergency back-up power
+* Two -80 ­­°C freezers, outfitted with emergency back-up power
