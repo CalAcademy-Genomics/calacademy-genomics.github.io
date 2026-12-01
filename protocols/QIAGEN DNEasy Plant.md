@@ -38,7 +38,6 @@ If possible, use material taken from young, freshly formed leaves since they con
 3. Pre-warm Buffer AE to 55°C.
 4. Label bags of plant tissue material with the appropriate DNA extraction or sample numbers.
 5. Cut tissue samples into small pieces and place into a standard screw-cap tube.
-{:style="counter-reset:none"}
 
 ### Protocol (per sample tube)
 6. Add approximately ¼ tube of homogenization beads and securely tighten the cap.
