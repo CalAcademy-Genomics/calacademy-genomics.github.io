@@ -16,10 +16,7 @@ To lyse open cells, to lyse open the nucleus and release the DNA, to prevent nat
 There are many types of extractions. We have included two common filter-based methods (QIAGEN DNeasy & QIAGEN QIAamp Micro). For recommendations of other methods of extraction, such as precipitation based extraction, bead based extraction, High Molecular Weight (HMW) extraction, or extraction for low-input material, please reach out to Athena or other CCG staff. 
 
 {: .warning }
-> <img src="https://github.com/CCG-CAS/gh-pages/blob/main/assets/ISO-biohazard.png?raw=true"
-    alt="Biohazard"
-    width="48"
-    align="left">
+> <img src="https://github.com/CCG-CAS/gh-pages/blob/main/assets/ISO-biohazard.png?raw=true" alt="Biohazard" width="48" align="left">
 > When extracting bird and mammal tissues, you are required to dispose of all supplies that come into contact with your tissue sample in a special biohazard waste receptacle. This includes disposal of gloves, tips, tubes, glass slides, and anything else (other than sharps) that has come into contact with the tissue sample during any step of the extraction procedure. Dispose of sharps in the red sharps container also marked as biohazard.
 > When extracting DNA from any bird and mammal samples, you are also required to:
 > - Work in a Biological Safety Cabinet with cleaning protocol (located in Micro Lab)
@@ -31,20 +28,12 @@ There are many types of extractions. We have included two common filter-based me
 ### For any Qiagen kit DNA extraction (Animal & Plant):
 
 {: .warning }
-> <img src="https://github.com/CCG-CAS/gh-pages/blob/main/assets/GHS-irritant.png?raw=true"
-    alt="Irritant"
-    width="48"
-    align="left">
-    <img src="https://github.com/CCG-CAS/gh-pages/blob/main/assets/GHS-corrosive.png?raw=true"
-    alt="GHS Corrosive" 
-    width="48"
-    align="left">
+> <img src="https://github.com/CCG-CAS/gh-pages/blob/main/assets/GHS-irritant.png?raw=true" alt="Irritant" width="48" align="left">
+> <img src="https://github.com/CCG-CAS/gh-pages/blob/main/assets/GHS-corrosive.png?raw=true" alt="GHS Corrosive" width="48" align="left">
 > Buffer AL and Buffer AW1 contain guanidine hydrochloride, which is harmful if swallowed and irritating to eyes, respiratory system and skin.  Wear appropriate clothing and gloves when handling. In the event of skin contact with Buffer AL and Buffer AW1, immediately wash the affected area with water. 
-> 
 > Guanidine hydrochloride can form highly reactive compounds when combined with bleach (sodium hypochlorite). If liquid with Buffer AL or Buffer AW1 is spilled, clean with suitable lab detergent and water. If the spilled liquid contains potentially infectious agents, clean first with lab detergent and water, and then with 1% (v/v) bleach. (DNeasy Blood & Tissue and DNeasy Plant Handbook 7/2006)
 
 ### Extraction Room Hazardous Waste Disposal
-
 The container labeled Guanidine Hydrochloride/Ethanol (EtOH) Waste includes: EtOH, AL, mixed AW1/EtOH, and mixed AW2/EtOH waste. **Reminder:** only water, soap and diluted bleach may go down the sink. Please reach out to Grace if you have any questions regarding hazardous waste disposal.
 
 ### CCG Google Calendar Reminder
