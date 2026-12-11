@@ -9,6 +9,8 @@ nav_external_links:
   - title: CCG Repair & Comment Form
     url: https://forms.gle/dk4QNiQUQ4AmCi7E7
     hide_icon: true 
+    opens_in_new_tab: true # set to true to open this link in a new tab - defaults to false
+
   - title: Cal Academy Homepage
     url: https://www.calacademy.org/
     hide_icon: true # set to true to hide the external link icon - defaults to false
