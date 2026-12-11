@@ -6,6 +6,9 @@ theme: just-the-docs
 
 # External navigation links
 nav_external_links:
+  - title: CCG Repair & Comment Form
+    url: https://forms.gle/dk4QNiQUQ4AmCi7E7
+    hide_icon: true 
   - title: Cal Academy Homepage
     url: https://www.calacademy.org/
     hide_icon: true # set to true to hide the external link icon - defaults to false
